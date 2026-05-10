@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SlapBaby</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <div class="sidebar">
+        <h2>SlapBaby</h2>
+        <div id="users"></div>
+    </div>
+
+    <div class="chat">
+        <div id="messages"></div>
+
+        <div class="bottom">
+            <input type="text" id="msg" placeholder="Scrivi un messaggio...">
+            <button onclick="sendMessage()">Invia</button>
+        </div>
+    </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
